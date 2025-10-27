@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "ConnectedServicesApp",
+    "slug": "connected-services-app",
+    "scheme": "connectedservices",
+    "web": { "bundler": "metro" },
+    "plugins": [
+      "expo-router",
+      ["expo-camera", { "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera." }],
+      "expo-location"
+    ]
+  }
+}
